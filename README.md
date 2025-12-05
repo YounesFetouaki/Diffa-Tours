@@ -1258,9 +1258,9 @@ Diffa Tours is a comprehensive, modern travel booking platform built with the la
 - ✅ Scalable architecture
 
 **Version**: 1.0.0
-**Last Updated**: December 5, 2024
-**Maintained by**: Diffa Tours Development Team
+**Last Updated**: December 5, 2025
+**Maintained by**: Devinno Development Team
 
 ---
 
-For questions or support, contact: contact@diffatours.com
+For questions or support, contact: Devinno.ma@gmail.com
